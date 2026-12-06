@@ -77,7 +77,7 @@ root.title('Шифрование методом перестановки')
 
 tk.Label(root, text='Исходный текст').grid(row=0, column=0, sticky='w')
 src = tk.Entry(root, width=40, fg='red')
-src.insert(0, '')
+src.insert(0, 'Моныч Роман Алексеевич')
 src.grid(row=0, column=1, sticky='w')
 
 r1, r2, r_tab = side(1, 'Работа на стороне респондента')
