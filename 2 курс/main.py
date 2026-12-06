@@ -67,7 +67,6 @@ def run(func, k1e, k2e, src, out, tab):
     out.insert(0, res)
     show(tab, tabs)
 
-
 def clear(*widgets):
     for w in widgets:
         w.delete('1.0', tk.END) if isinstance(w, tk.Text) else w.delete(0, tk.END)
